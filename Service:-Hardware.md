@@ -1,6 +1,7 @@
 MENU HERE
-IMAGE HERE
+![Hardware Security](https://github.com/alinanilson/webdoc/blob/master/images/hardware.jpeg)
 
+## Hardware
 Recently, the number of incidents connected with attacks on ATMs and self-service terminals of credit institutions that lead to the theft of cash funds has grown substantially. 
 
 BlahBlah Cybersecurity offers the following list of works in this area:
