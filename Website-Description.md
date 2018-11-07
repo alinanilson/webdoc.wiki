@@ -1,6 +1,6 @@
 # Detailed Description of the Website
 ## Puprose
-This website is intended to attract new customers via the Internet and provide them with a covenient interface to browse trough our services and order them, as well as give feedbeck and ask for consultations. Visitors to the website will also have an opportunity to learn the besics of the technical procedures employed by our company in the Tutorials section.
+This website is intended to attract new customers via the Internet and provide them with a covenient interface to browse trough our services and order them, as well as give feedbeck and ask for consultations. Visitors to the website will also have an opportunity to learn the basics of the technical procedures employed by our company in the Tutorials section.
 ## List of Webpages
 1. Home Page
 2. Our Services
