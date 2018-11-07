@@ -1,7 +1,6 @@
 MENU HERE
-IMAGE HERE
-
-CS incident management
+![CS Incident Managment](https://github.com/alinanilson/webdoc/blob/master/images/incidentmanagment.jpg)
+## CS incident management
 BlahBlah Cybersecurity helps businesses in the investigation of crimes, the weapon of which was a computer. Our specialists restore the picture of what happened, collecting and analyzing digital evidence from various electronic devices. We help find the perpetrators of the incidents and hold them accountable. 
 
 Incident investigation services can include: 
