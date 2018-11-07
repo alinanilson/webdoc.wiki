@@ -1,6 +1,6 @@
 MENU HERE
-IMAGE HERE
-
+![Digital Forensics](https://github.com/alinanilson/webdoc/blob/master/images/forensics.jpg)
+## Forensics
 BlahBlah Cybersecurity conducts computer-technical expertise, providing the following services: 
 
 * Search on the storage medium for documents, images, messages and other relevant information, including in a remote, hidden, encrypted form
