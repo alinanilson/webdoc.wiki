@@ -1,4 +1,4 @@
-Logo                    Name of the company
+Logo                    BBSec
 
 ***
  Menu: Services, Contects, TutorialsForm1
