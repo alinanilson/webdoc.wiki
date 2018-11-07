@@ -13,6 +13,7 @@ This website is intended to attract new customers via the Internet and provide t
 9. Penetration testing
 10. Contact Us
 11. Tutorials
+<br>Content of each page can be found in the corresponding draft page.
 ## Logo
 The logo of the company should be created in SBG on the basis of the provided picture.
 It should be used in the head (if possible) and in the header of the website.
@@ -23,6 +24,8 @@ The price list page should be created on the basis of an XML document that speci
 * price for big business;
 * price for gov companies;
 * approximate timeframe;
+## Video Content
+The Tutorials page should contain several embeded videos provided in the corresponding draft page.
 ## Design Details
 ### Fonts:
 1. Name of the company
@@ -40,3 +43,4 @@ The price list page should be created on the basis of an XML document that speci
 * [Palette 1](http://paletton.com/#uid=72Z0J0kllllaFw0g0qFqFg0w0aF)
 * [Palette 2](http://paletton.com/#uid=54O1q0ke4ilist+fOof9Zau9H5C)
 * [Palette 3](http://paletton.com/#uid=50P0C1kgUtYimvFhHuMfQtgegsJk0p8X21ca0Wa013369w1uk00Uz00O+00Pl00+000++)
+## Website Design Diagram
