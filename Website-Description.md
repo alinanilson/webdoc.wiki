@@ -17,6 +17,7 @@ This website is intended to attract new customers via the Internet and provide t
 ## Logo
 The logo of the company should be created in SBG on the basis of the provided picture.
 It should be used in the head (if possible) and in the header of the website.
+<br>![Logo](https://raw.githubusercontent.com/alinanilson/webdoc/master/images/Logo.PNG)
 ## Price List
 The price list page should be created on the basis of an XML document that specifices the following charateristics:
 * name of the service
