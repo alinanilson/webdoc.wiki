@@ -7,3 +7,4 @@ Due to the constantly toughening supervision and the strengthening of informatio
 BlahBlah Cybersecurity experts have many years of experience in conducting audits and solving various issues related to bringing the IT processes of organizations and maintaining them in accordance with the requirements of regulatory documents such as CBR standards and regulations, PCI DSS, SWIFT requirements, etc. 
 
 ORDER BUTTON (redirs to contacts page) 
+PRICE LIST BUTTON (link to price list)
