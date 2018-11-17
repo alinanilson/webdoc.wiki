@@ -15,4 +15,4 @@ Works on the direction of consulting may include:
 * Ensuring business continuity
 * Training in the basics of information security
 
-ORDER BUTTON (redirs to cont page)
+ORDER BUTTON (redirs to cont page)  PRICE LIST BUTTON (link to price list)
