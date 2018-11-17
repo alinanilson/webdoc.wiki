@@ -47,6 +47,8 @@ The Tutorials page should contain several embeded videos provided in the corresp
 ### Layout
 General
 ![General layout](https://github.com/alinanilson/webdoc/blob/master/General.jpg?raw=true)
+Our Services Page
+![Services](https://github.com/alinanilson/webdoc/blob/master/our%20serv.jpg?raw=true)
 Single Service Page
 ![Service Layout](https://github.com/alinanilson/webdoc/blob/master/Service.jpg?raw=true)
 Contact Us Page
