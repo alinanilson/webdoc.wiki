@@ -1,6 +1,8 @@
 MENU HERE
 IMAGE HERE
 
+![](https://github.com/alinanilson/webdoc/raw/master/Contact.jpg?raw=true)
+
 The contacts according to this layout: 
 #layout here# 
 Form1 | Form2 
