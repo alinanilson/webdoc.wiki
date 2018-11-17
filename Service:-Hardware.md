@@ -14,3 +14,5 @@ BlahBlah Cybersecurity offers the following list of works in this area:
 * Control the elimination of identified vulnerabilities
 
 ORDER BUTTON (redirects to "contacts" page)
+
+PRICE LIST BUTTON (link to price list)
