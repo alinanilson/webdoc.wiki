@@ -52,3 +52,4 @@ Single Service Page
 Contact Us Page
 ![Contact Us Layout](https://github.com/alinanilson/webdoc/blob/master/Contact.jpg?raw=true)
 ## Website Design Diagram
+![Diagram](https://github.com/alinanilson/webdoc/blob/master/diagram.jpg?raw=true)
