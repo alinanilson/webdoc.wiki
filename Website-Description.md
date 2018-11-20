@@ -15,7 +15,7 @@ This website is intended to attract new customers via the Internet and provide t
 11. Tutorials
 <br>Content of each page can be found in the corresponding draft page.
 ## Logo
-The logo of the company should be created in SBG on the basis of the provided picture.
+The logo of the company should be created in SVG on the basis of the provided picture.
 It should be used in the head (if possible) and in the header of the website. In the header it should be a link to the home page.
 <br>![Logo](https://raw.githubusercontent.com/alinanilson/webdoc/master/images/Logo.PNG)
 ## Price List
